@@ -43,12 +43,12 @@ val fdroidBuild = providers.gradleProperty("fdroidBuild").orNull?.toBooleanStric
 
 android {
     namespace = "app.ecorota"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "app.ecorota"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 36
         versionCode = appVersionCode
         versionName = appVersionName
         vectorDrawables.useSupportLibrary = true
